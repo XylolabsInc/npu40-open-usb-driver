@@ -1,0 +1,4 @@
+# SPDX-License-Identifier: GPL-2.0-only
+# Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
+
+SUBSYSTEM=="npu40_usb_open", KERNEL=="npu40_usb[0-9]*", MODE="0660", GROUP="render"
