@@ -7,7 +7,7 @@
 
 <h1 align="center">npu40-open-usb-driver</h1>
 
-Out-of-tree Linux kernel driver (`npu40_usb_open`, GPL-2.0-only) providing a character device interface for USB NPU devices on 64-bit little-endian Linux (`x86_64` and `aarch64`, kernels 5.15 through 7.0).
+Out-of-tree Linux kernel driver (`npu40_usb_open`, GPL-2.0-only OR Apache-2.0) providing a character device interface for USB NPU devices on 64-bit little-endian Linux (`x86_64` and `aarch64`, kernels 5.15 through 7.0).
 
 ## Build and install
 
@@ -34,4 +34,4 @@ are documented in the
 
 ## License
 
-GPL-2.0-only. See [LICENSE](LICENSE). Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
+Licensed under GPL-2.0-only OR Apache-2.0, at your choice: [Apache-2.0](LICENSE-APACHE-2.0), [GPL-2.0](LICENSE-GPL-2.0). Copyright (c) 2026 Jiyong Youn (hletrd), Xylolabs Inc.
